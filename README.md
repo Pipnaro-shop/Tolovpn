@@ -1,9 +1,9 @@
 <div align="center">
 
-# FoxyVPN - Unofficial Firefox VPN Client
+# ToloVPN - Unofficial Pipnaro VPN Client
 
 <p align="center">
-  <img src="https://i.ibb.co/8D9KdmNk/6a07263d16c0.png" alt="FoxyVPN Logo" width="150"/>
+  <img src="https://i.ibb.co/8D9KdmNk/6a07263d16c0.png" alt="ToloVPN Logo" width="150"/>
 </p>
 
 ![Android](https://img.shields.io/badge/Android-212121?style=for-the-badge&logo=android&logoColor=white)
@@ -12,7 +12,7 @@
 ![Sing-Box](https://img.shields.io/badge/Sing--Box-212121?style=for-the-badge&logo=go&logoColor=white)
 ![License](https://img.shields.io/badge/License_MIT-212121?style=for-the-badge)
 
-*FoxyVPN is a modern, privacy-focused Android client for Mozilla's Firefox VPN service. Powered by a customized sing-box core, it connects directly to Mozilla's global Fastly edge network using high-performance MASQUE protocol with HTTP/1.1, HTTP/2, and HTTP/3 support.*
+*ToloVPN is a modern, privacy-focused Android client for Pipnaro VPN service. Powered by a customized sing-box core, it connects directly to Mozilla's global Fastly edge network using high-performance MASQUE protocol with HTTP/1.1, HTTP/2, and HTTP/3 support.*
 
 </div>
 
@@ -21,7 +21,7 @@
 ## ✨ Features
 
 ### Core & Privacy
-- **Firefox Account Integration**
+- **Pipnaro Server Account Integration**
 - **System-Wide VPN Tunneling**
 - **Split Tunneling (Per-App Selection)**
 - **IP Protocol Modes (Dual-Stack, Prefer IPv4/IPv6, IPv4/IPv6-Only)**
